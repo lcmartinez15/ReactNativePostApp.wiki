@@ -1,7 +1,4 @@
-# Project Costing Report
-
-
-EndPoint: api/projectresources/ProjectCosting?include=employeerelationships&month=1&year=2021
+**EndPoint:** api/projectresources/ProjectCosting
 
 Controller: ProjectResourcesController
 Method: GetProjectCosting(int month, int year)

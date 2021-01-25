@@ -10,11 +10,11 @@
 1. Some validations month and year
 2. Defined start day and end day
 3. Get projects info in the service _projectService.GetProjectCostingReport(startDate, endDate);
-> get project data of Project table and include data Client, ProjectResources, ProjectResources.Employee, ProjectResources.JobRole
+> Get project data of Project table and include data Client, ProjectResources, ProjectResources.Employee, ProjectResources.JobRole
 
 
 
-> search employees on the bench and add his data like a bench project. AddEmployeesOnBench(List<Project> projects, DateTime startDate, DateTime endDate)
+> Search employees on the bench and add his data like a bench project. AddEmployeesOnBench(List<Project> projects, DateTime startDate, DateTime endDate)
 Task<IEnumerable<BenchReportDetailHelper>> GetBenchReportDetail(DateTime startDate, DateTime endDate)
 Tables: Employee, benchReportDetail
 

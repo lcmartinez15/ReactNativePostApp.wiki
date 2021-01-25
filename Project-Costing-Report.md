@@ -14,10 +14,8 @@
 
 
 
-serach employees on bench and add his data like a bench project
-
-AddEmployeesOnBench(List<Project> projects, DateTime startDate, DateTime endDate)
+> search employees on bench and add his data like a bench project. AddEmployeesOnBench(List<Project> projects, DateTime startDate, DateTime endDate)
 Task<IEnumerable<BenchReportDetailHelper>> GetBenchReportDetail(DateTime startDate, DateTime endDate)
 Tables: Employee, benchReportDetail
 
-With the complete list of projects check eachone and search on the Project Resources  each employee  and get employeeAttendance
+> With the complete list of projects check eachone and search on the Project Resources  each employee  and get employeeAttendance

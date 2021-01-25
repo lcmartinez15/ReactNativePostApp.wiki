@@ -18,4 +18,4 @@
 Task<IEnumerable<BenchReportDetailHelper>> GetBenchReportDetail(DateTime startDate, DateTime endDate)
 Tables: Employee, benchReportDetail
 
-> With the complete list of projects check eachone and search on the Project Resources  each employee  and get employeeAttendance
+4. With the complete list of projects check eachone and search on the Project Resources  each employee  and get employeeAttendance

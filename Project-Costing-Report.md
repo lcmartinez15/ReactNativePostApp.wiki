@@ -13,7 +13,6 @@
 * Gets projects data of Project table and includes data Client, ProjectResources, ProjectResources.Employee, ProjectResources.JobRole
 
 
-
 * Search employees in bench and add this data as a bench project. 
 
 **AddEmployeesOnBench(List<Project> projects, DateTime startDate, DateTime endDate)**

@@ -7,15 +7,15 @@
 
 **Steps**
 
-1. Some validations month and year
-2. Defined start day and end day
-3. Get projects info in the service _projectService.GetProjectCostingReport(startDate, endDate);
-> Get project data of Project table and include data Client, ProjectResources, ProjectResources.Employee, ProjectResources.JobRole
+1. Performs Month and Year validations
+2. Defines a Start Day and End day
+3. Gets the projects information from the service **_projectService.GetProjectCostingReport(startDate, endDate);**
+> Gets projects data of Project table and includes data Client, ProjectResources, ProjectResources.Employee, ProjectResources.JobRole
 
 
 
-> Search employees on the bench and add his data like a bench project. AddEmployeesOnBench(List<Project> projects, DateTime startDate, DateTime endDate)
+> Search employees in bench and add this data as a bench project. AddEmployeesOnBench(List<Project> projects, DateTime startDate, DateTime endDate)
 Task<IEnumerable<BenchReportDetailHelper>> GetBenchReportDetail(DateTime startDate, DateTime endDate)
 Tables: Employee, benchReportDetail
 
-4. With the complete list of projects check each one and search on the Project Resources  each employee  and get employeeAttendance
+4. With the complete list of projects, it checks each one and searches each employee on the Project Resources table  and gets employeeAttendance

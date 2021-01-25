@@ -9,7 +9,9 @@
 
 1- Some validations month and year
 2- Defined stard day and end day
-3- _projectService.GetProjectCostingReport(startDate, endDate);
+3- Get projects info on the service _projectService.GetProjectCostingReport(startDate, endDate);
+
+***
 get data project of Project table and include data Client, ProjectResources, ProjectResources.Employee, ProjectResources.JobRole
 
 

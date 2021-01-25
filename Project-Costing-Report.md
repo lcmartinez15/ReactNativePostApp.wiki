@@ -1,9 +1,8 @@
 **EndPoint:** api/projectresources/ProjectCosting
+**Controller:** ProjectResourcesController
+**Method:** GetProjectCosting(int month, int year)
 
-Controller: ProjectResourcesController
-Method: GetProjectCosting(int month, int year)
-
-Steps
+**Steps**
 1- Some validations month and year
 2- Defined stard day and end day
 3- _projectService.GetProjectCostingReport(startDate, endDate);

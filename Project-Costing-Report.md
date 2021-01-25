@@ -12,7 +12,7 @@
 3. Gets the projects information from the service **_projectService.GetProjectCostingReport(startDate, endDate);**
 * Gets projects data of Project table and includes data Client, ProjectResources, ProjectResources.Employee, ProjectResources.JobRole
 
-
+![](https://github.com/lcmartinez15/ReactNativePostApp/blob/master/Blank%20diagram.jpg?raw=true)
 * Search employees in bench and add this data as a bench project. 
 
 **AddEmployeesOnBench(List<Project> projects, DateTime startDate, DateTime endDate)**

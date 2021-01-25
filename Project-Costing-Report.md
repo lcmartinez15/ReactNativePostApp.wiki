@@ -10,11 +10,11 @@
 1. Performs Month and Year validations
 2. Defines a Start Day and End day
 3. Gets the projects information from the service **_projectService.GetProjectCostingReport(startDate, endDate);**
-> Gets projects data of Project table and includes data Client, ProjectResources, ProjectResources.Employee, ProjectResources.JobRole
+* > Gets projects data of Project table and includes data Client, ProjectResources, ProjectResources.Employee, ProjectResources.JobRole
 
 
 
-> Search employees in bench and add this data as a bench project. 
+* > Search employees in bench and add this data as a bench project. 
 
 **AddEmployeesOnBench(List<Project> projects, DateTime startDate, DateTime endDate)**
 

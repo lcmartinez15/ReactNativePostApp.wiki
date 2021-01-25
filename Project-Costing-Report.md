@@ -1,6 +1,9 @@
 **EndPoint:** api/projectresources/ProjectCosting
+
 **Controller:** ProjectResourcesController
+
 **Method:** GetProjectCosting(int month, int year)
+
 
 **Steps**
 1- Some validations month and year
